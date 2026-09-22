@@ -1,7 +1,5 @@
 # FMS²: Unified Flow Matching for Segmentation and Synthesis of Thin Structures
 
-Official implementation of the ECCV paper:
-
 > **FMS²: Unified Flow Matching for Segmentation and Synthesis of Thin Structures**  
 > *B. Asadi, P. Wu, M. Golparvar-Fard, V. Shah, R. Hajj*  
 > European Conference on Computer Vision (ECCV), 2026
