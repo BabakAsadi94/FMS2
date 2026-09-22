@@ -1,13 +1,10 @@
 # FMS²: Unified Flow Matching for Segmentation and Synthesis of Thin Structures
 
-> **FMS²: Unified Flow Matching for Segmentation and Synthesis of Thin Structures**  
-> *B. Asadi, P. Wu, M. Golparvar-Fard, V. Shah, R. Hajj*  
-
 ---
 
 ## Overview
 
-FMS addresses the data scarcity problem in crack segmentation by pairing two symmetric flow-matching components — one for synthesis, one for segmentation — into an end-to-end data-augmentation pipeline:
+ FMS² addresses the data scarcity problem in crack segmentation by pairing two symmetric flow-matching components — one for synthesis, one for segmentation — into an end-to-end data-augmentation pipeline:
 
 | Component | Direction | Description |
 |-----------|-----------|-------------|
